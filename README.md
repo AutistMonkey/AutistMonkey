@@ -12,9 +12,7 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=autistmonkey&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Aziz's GitHub Streak" />
-</p>
+
 
 ## 🛠️ Tech Stack
 
@@ -55,9 +53,6 @@
   </a>
   <a href="mailto:azizrk19@gmail.com">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" />
-  </a>
-  <a href="https://github.com/AutistMonkey">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40" />
   </a>
 </p>
 
