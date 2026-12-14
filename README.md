@@ -10,41 +10,42 @@
 - 🤖 Interested in building practical AI systems, from machine learning pipelines and deep learning models to RAG applications and local LLM integrations.
 - 💻 I enjoy turning ideas into working software, combining backend engineering, data science, and modern web technologies.
 
-## 🛠️ Languages & Tools
-
-> ### Programming Languages
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQL" width="48" height="48" />
+  <img src="https://streak-stats.demolab.com/?user=autistmonkey&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Aziz's GitHub Streak" />
 </p>
 
-> ### AI & Machine Learning
+## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Machine Learning" width="48" height="48" />
-</p>
+**Programming Languages**
 
-<p align="center">
-  <sub>Machine Learning · Deep Learning · LLMs · RAG</sub>
-</p>
+`Python` · `Java` · `SQL`
 
-> ### Frontend
+**AI & Data Science**
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" />
-</p>
+`Machine Learning` · `Deep Learning` · `NLP` · `LLMs` · `RAG` · `FAISS` · `Hugging Face`
 
-> ### Backend
+**Backend & APIs**
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="Django" width="48" height="48" />
-</p>
+`Django` · `FastAPI` · `REST APIs`
+
+**Frontend**
+
+`React` · `JavaScript` · `HTML` · `CSS`
+
+**Databases & Data**
+
+`Oracle` · `SQL` · `FAISS`
+
+**DevOps & Monitoring**
+
+`Docker` · `Prometheus` · `Git`
 
 ## 🚀 What I'm Building
 
 - **MONKEY** — A private, locally running AI assistant.
-- **Portfolio AI Assistant** — An AI-powered assistant that answers questions about my professional background, skills, projects, and experience using RAG.
+- **Portfolio AI Assistant** — An AI-powered assistant that answers questions about my professional background, skills, projects, and experience using a RAG pipeline.
 
 ## 🔗 Connect with Me
 
