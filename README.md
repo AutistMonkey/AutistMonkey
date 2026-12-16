@@ -10,8 +10,6 @@
 - 🤖 Interested in building practical AI systems, from machine learning pipelines and deep learning models to RAG applications and local LLM integrations.
 - 💻 I enjoy turning ideas into working software, combining backend engineering, data science, and modern web technologies.
 
-## 📊 GitHub Stats
-
 
 
 ## 🛠️ Tech Stack
