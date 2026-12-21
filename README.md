@@ -32,7 +32,7 @@ Django · FastAPI · REST APIs
 
 **Frontend**
 
-React · JavaScript · HTML · CSS
+React · JavaScript · Astro
 
 **Databases & Data**
 
